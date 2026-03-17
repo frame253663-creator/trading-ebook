@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Institutional Edge - E-Book</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Color Palette */
+            --navy-blue: #0A192F;
+            --navy-light: #112240;
+            --off-white: #FAF9F6;
+            --off-white-dark: #F0EFEB;
+            --gold: #D4AF37;
+            --gold-light: #F3E5AB;
+            --text-main: #333333;
+            --text-muted: #555555;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #E5E5E5; /* Background behind the book */
+            font-family: 'Prompt', sans-serif;
+            color: var(--text-main);
+            line-height: 1.8;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            color: var(--navy-blue);
+            margin-top: 2.5rem;
+            margin-bottom: 1.2rem;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            text-align: center;
+            line-height: 1.2;
+            color: var(--navy-blue);
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+            margin-top: 3rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: var(--navy-light);
+            border-left: 4px solid var(--gold);
+            padding-left: 15px;
+            margin-top: 2rem;
+        }
+
+        p {
+            font-size: 1.15rem;
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+            text-align: justify;
+        }
+
+        ul {
+            margin-bottom: 2rem;
+            font-size: 1.15rem;
+            font-weight: 300;
+        }
+
+        li {
+            margin-bottom: 1rem;
+        }
+
+        strong {
+            font-weight: 600;
+            color: var(--navy-blue);
+        }
+
+        /* Layout */
+        .book-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: var(--off-white);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .page {
+            padding: 60px 80px;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            background-color: var(--navy-blue);
+            color: var(--off-white);
+            height: 100vh;
+            min-height: 800px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border: 15px solid var(--gold);
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        .cover-page h1 {
+            color: var(--gold);
+            margin-bottom: 10px;
+            font-size: 4.5rem;
+        }
+
+        .cover-subtitle {
+            font-family: 'Prompt', sans-serif;
+            font-size: 1.5rem;
+            color: var(--off-white);
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+        }
+
+        .author-name {
+            font-family: 'Prompt', sans-serif;
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-top: auto;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        /* UI Elements */
+        .pro-tip {
+            background-color: var(--off-white-dark);
+            border-left: 4px solid var(--navy-blue);
+            padding: 25px;
+            margin: 40px 0;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.02);
+        }
+
+        .pro-tip strong {
+            color: var(--gold);
+            font-style: normal;
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Divider */
+        .chapter-divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+            margin: 80px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .page {
+                padding: 40px 25px;
+            }
+            .cover-page h1 {
+                font-size: 3rem;
+            }
+            .cover-subtitle {
+                font-size: 1.2rem;
+            }
+            p, ul {
+                font-size: 1.05rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="book-container">
+    
+    <!-- Cover Page -->
+    <div class="cover-page">
+        <h1>The Institutional Edge</h1>
+        <div class="cover-subtitle">เจาะลึกระบบเทรด SMC, ICT และ Advanced Price Action</div>
+        <div style="width: 60px; height: 3px; background-color: var(--gold); margin: 20px auto;"></div>
+        <p style="color: var(--off-white-dark); font-weight: 300; max-width: 600px; font-size: 1.2rem; text-align: center;">
+            เปลี่ยนมุมมองจากรายย่อยที่ถูกล่า สู่การมองกราฟผ่านสายตาของสถาบันการเงิน
+        </p>
+        <div class="author-name">Professional Trading Guide</div>
+    </div>
+
+    <!-- Content Pages -->
+    <div class="page">
+        
+        <!-- บทนำ -->
+        <h2>บทนำ: ทำความเข้าใจเกมของตลาด (The Name of the Game)</h2>
+        <p>ก่อนที่เราจะไปตีเส้นบนกราฟ หรือมองหาจุดเข้าเทรดที่สมบูรณ์แบบ สิ่งแรกและสำคัญที่สุดที่คุณต้องรู้คือ <strong>"คุณกำลังเล่นอยู่ในเกมของใคร?"</strong></p>
+        <p>ตลาดการเงินไม่ว่าจะเป็น Forex, ทองคำ, หรือคริปโตเคอร์เรนซี ไม่ได้เคลื่อนที่แบบสุ่ม (Random) และไม่ได้ถูกขับเคลื่อนด้วยอินดิเคเตอร์พื้นฐานทั่วไปที่คุณเคยเรียนรู้มา ตลาดนี้คือสนามรบของ "สถาบันการเงินขนาดใหญ่" (Smart Money) ผู้มีเม็ดเงินมหาศาล และพวกเขาไม่ได้เล่นเกมเดียวกับคุณ</p>
+
+        <h3>ทำไมกราฟถึงเคลื่อนที่? (The Algorithm)</h3>
+        <p>กราฟเคลื่อนที่ด้วยสิ่งเดียวเท่านั้น นั่นคือ <strong>"สภาพคล่อง" (Liquidity)</strong> สถาบันการเงินไม่สามารถกดปุ่ม "ซื้อ" สินทรัพย์มูลค่ามหาศาลได้ในคลิกเดียวเหมือนรายย่อย หากพวกเขาทำแบบนั้น ราคาจะพุ่งขึ้นอย่างรุนแรงจนพวกเขาได้ต้นทุนที่แพงหูฉี่ (Slippage) ดังนั้น พวกเขาต้องใช้ความอดทนและสร้าง "กับดัก" เพื่อหาคนมาขายให้พวกเขาในราคาที่ถูกที่สุด</p>
+        <p>อัลกอริทึมของตลาด (Interbank Price Delivery Algorithm - IPDA) ถูกโปรแกรมมาเพื่อค้นหาว่า "เงินของรายย่อยอยู่ที่ไหน" ราคาจะวิ่งไปหาจุดที่มีคำสั่ง Stop Loss (SL) หรือ Pending Orders กองอยู่รวมกันเสมอ เพราะนั่นคือที่ที่มีสภาพคล่องมากพอให้สถาบันจับคู่คำสั่งซื้อขาย (Fill Orders) ของตนเองได้</p>
+
+        <h3>Retail vs. Institutional Mindset</h3>
+        <p>หากคุณยังเทรดด้วยมุมมองแบบเดิม คุณจะตกเป็นเหยื่อของสถาบันเสมอ</p>
+        <ul>
+            <li><strong>Retail Mindset (รายย่อย):</strong> มองหาแนวรับ-แนวต้าน (Support/Resistance), เทรดตาม Trendline, หรือรอซื้อเมื่ออินดิเคเตอร์บอกว่า Oversold เมื่อรายย่อยนับล้านคนทั่วโลกทำเหมือนกัน จุดเหล่านี้จึงกลายเป็น "แหล่งรวม Stop Loss" ที่ใหญ่ที่สุด</li>
+            <li><strong>Institutional Mindset (สถาบัน):</strong> มองหาแหล่งรวม Stop Loss ของรายย่อย พวกเขาใช้แนวรับ-แนวต้านที่คุณตีเส้นไว้นั่นแหละ เป็นเป้าหมายในการวิ่งชน (Liquidity Sweep) เพื่อดึงเอาสภาพคล่องมาใช้ดันราคาไปในทิศทางที่พวกเขาต้องการจริงๆ</li>
+        </ul>
+        <p>หนังสือเล่มนี้จะเปลี่ยนมุมมองของคุณใหม่ทั้งหมด คุณจะเลิกเป็นคนที่ถูกล่า และเริ่มมองตลาดผ่านสายตาของสถาบัน</p>
+
+        <div class="chapter-divider"></div>
+
+        <!-- ภาคที่ 1 -->
+        <h2>ภาคที่ 1: โครงสร้างหลักและบริบท (Market Structure & Context)</h2>
+        <p>"โครงสร้างตลาดคือเข็มทิศ หากคุณอ่านโครงสร้างผิด เทคนิคที่เหลือก็ไร้ความหมาย" การอ่านโครงสร้างตลาดที่ถูกต้อง คือการอ่าน "เจตนา" ของ Smart Money ว่าพวกเขากำลังพาราคาไปทางไหน</p>
+
+        <h3>1. การวิเคราะห์โครงสร้างตลาด (Market Structure)</h3>
+        <p>การมองเทรนด์ไม่ใช่แค่การลากเส้น Trendline เฉียงๆ ขึ้นไป แต่คือการสังเกต "พฤติกรรมการทำสวิง" ของราคา (Swing Highs / Swing Lows) อย่างเป็นระบบ</p>
+        <ul>
+            <li><strong>Break of Structure (BOS):</strong> คือการที่ราคาสามารถทำ Higher High (ในเทรนด์ขาขึ้น) หรือ Lower Low (ในเทรนด์ขาลง) พร้อมกับ <strong>"ปิดแท่งเทียน (Body Close)"</strong> ทะลุสวิงเดิมได้อย่างชัดเจน การเกิด BOS เป็นการยืนยันว่าสถาบันยังมีเจตนาที่จะอัดฉีดเงินเพื่อผลักดันราคาไปในทิศทางเดิม</li>
+            <li><strong>Change of Character (CHOCH):</strong> คือสัญญาณแรกสุดของการเปลี่ยนเทรนด์ เกิดขึ้นเมื่อราคาทำลายสวิงล่าสุดที่ส่งให้เกิด BOS (ตัวอย่าง: ในเทรนด์ขาขึ้น ราคาตกลงมาหลุด Low ล่าสุดที่ส่งให้ราคาไปทำ High ใหม่) CHOCH คือเสียงกระซิบจากสถาบันว่า "การไหลเวียนของเงินกำลังจะเปลี่ยนฝั่ง"</li>
+        </ul>
+
+        <h3>2. การไหลเวียนของคำสั่งซื้อ (Order Flow)</h3>
+        <p>Order Flow คือการดูว่าปัจจุบันสถาบันกำลังควบคุมราคาให้ความเคารพ (Respect) โซนฝั่งไหนมากกว่ากัน การเทรดที่ปลอดภัยและมีโอกาสชนะสูง คือการไหลไปตาม Institutional Order Flow เสมอ</p>
+        <ul>
+            <li><strong>Bullish Order Flow (ฝั่งซื้อคุมตลาด):</strong> ราคาจะให้ความเคารพโซน Demand (ลงมาทดสอบแล้วเด้งกลับ) และจะพุ่งขึ้นไปทำลายโซน Supply (ทะลุแนวต้านขึ้นไปอย่างง่ายดาย)</li>
+            <li><strong>Bearish Order Flow (ฝั่งขายคุมตลาด):</strong> ราคาจะให้ความเคารพโซน Supply (ขึ้นไปชนแล้วร่วง) และจะทะลุทำลายโซน Demand ลงมาอย่างรุนแรง</li>
+        </ul>
+
+        <div class="pro-tip">
+            <strong>ทริคสำคัญจากมืออาชีพ:</strong> 
+            อย่าเพิ่งสวนเทรนด์จนกว่าจะเห็น CHOCH ชัดเจน! หากคุณยังเห็นราคาเด้งจากแนวรับของสถาบัน (เช่น Order Block ขาขึ้น) นั่นแปลว่า Bullish Order Flow ฝั่งเดิมยังคงทำงานอยู่ การพยายามไปดัก Sell ที่ยอดดอย มักจะจบลงด้วยการเป็นสภาพคล่องให้สถาบัน
+        </div>
+
+        <h3>3. Multi-Timeframe Analysis (Top-Down Analysis)</h3>
+        <p>นี่คือกุญแจดอกสำคัญที่แยกเทรดเดอร์มืออาชีพออกจากมือใหม่ การวิเคราะห์กราฟไทม์เฟรมเดียวเหมือนการมองโลกผ่านหลอดกาแฟ คุณจะเห็นแค่ภาพตรงหน้า แต่ไม่เห็นภาพรวมทั้งหมด</p>
+        <ul>
+            <li><strong>Higher Timeframe (HTF) - ภาพใหญ่ (เช่น Daily, 4H):</strong> เราใช้ HTF เพื่อหา <strong>"ทิศทางหลัก (Bias)"</strong> และ <strong>"เป้าหมายราคา (Draw on Liquidity)"</strong> คุณต้องตอบตัวเองให้ได้ว่า "วันนี้ราคาน่าจะวิ่งไปกิน Stop Loss ตรงไหน?"</li>
+            <li><strong>Lower Timeframe (LTF) - ภาพเล็ก (เช่น 15m, 5m):</strong> เมื่อเราได้ทิศทางจาก HTF แล้ว เราจะรอให้ราคาในกราฟเล็กวิ่งเข้ามาชนโซนสำคัญของกราฟใหญ่ (POI) จากนั้น เราจะซูมเข้าไปเพื่อรอให้ LTF เกิดการเปลี่ยนโครงสร้าง (CHOCH) เป็นการยืนยันว่าสถาบันพร้อมจะพาราคาไปตามเทรนด์ใหญ่แล้ว</li>
+        </ul>
+
+        <div class="chapter-divider"></div>
+
+        <!-- ภาคที่ 2 -->
+        <h2>ภาคที่ 2: หัวใจของสภาพคล่อง (The Power of Liquidity)</h2>
+        <p>สถาบันการเงินขนาดใหญ่มีปัญหาท้าทายข้อหนึ่งที่เทรดเดอร์รายย่อยไม่มีวันเข้าใจ นั่นคือ <strong>"ขนาดของเม็ดเงิน"</strong> หากคุณมีเงิน 1,000 ดอลลาร์ คุณสามารถกดเข้าซื้อและได้ของครบในเสี้ยววินาที แต่ถ้าสถาบันต้องการซื้อสินทรัพย์มูลค่า 1,000 ล้านดอลลาร์ พวกเขาไม่สามารถกดซื้อรวดเดียวได้ ทางออกเดียวของสถาบันคือ พวกเขาต้องหา "คนขาย" จำนวนมหาศาลมารองรับออเดอร์ และนั่นคือที่มาของการออกล่า <strong>"สภาพคล่อง (Liquidity)"</strong></p>
+
+        <h3>1. สภาพคล่องคือเชื้อเพลิง (Liquidity Pools)</h3>
+        <p>Liquidity ในมุมมองของตลาดคือ "จุดที่มีคำสั่งซื้อขายรออยู่เป็นจำนวนมาก" ซึ่งส่วนใหญ่ก็คือ Stop Loss (SL) หรือ Pending Orders (Buy Stop / Sell Stop) ของเทรดเดอร์รายย่อยนั่นเอง</p>
+        <ul>
+            <li><strong>Buy Stops Liquidity (BSL):</strong> มักจะกองอยู่เหนือ Swing High เก่า, แนวต้าน, หรือเส้น Trendline ขาลง เมื่อสถาบันต้องการ "ขาย" ของลอตใหญ่ พวกเขาจะดันราคาขึ้นไปทำลายแนวต้านเหล่านี้ เพื่อกระตุ้นให้รายย่อยโดนตัดขาดทุน (ซึ่งการตัดขาดทุนฝั่ง Sell คือคำสั่ง Buy) สถาบันจึงได้โอกาสโยนของขายใส่คำสั่งซื้อเหล่านั้น</li>
+            <li><strong>Sell Stops Liquidity (SSL):</strong> มักจะอยู่ใต้ Swing Low เก่า, แนวรับ, หรือเส้น Trendline ขาขึ้น เมื่อสถาบันต้องการ "ซื้อ" พวกเขาจะทุบราคาลงมาหลุดแนวรับ เพื่อกวาดเอา Stop Loss ฝั่งซื้อ (ซึ่งแปรสภาพเป็นคำสั่ง Sell) มาแมตช์กับออเดอร์ Buy ของพวกเขา</li>
+        </ul>
+
+        <h3>2. การกวาดสภาพคล่อง (Liquidity Sweeps)</h3>
+        <p>เมื่อคุณเข้าใจแล้วว่าเงินอยู่ที่ไหน สิ่งต่อมาที่ต้องมองหาคือ <strong>พฤติกรรมการกวาด (Sweep)</strong> นี่คือสัญญาณที่ทรงพลังที่สุดในระบบ ICT</p>
+        <p>การกวาดสภาพคล่องจะเกิดขึ้นเมื่อราคาพุ่งทะลุ High หรือ Low สำคัญไปเพียงเล็กน้อย (แตะโดนโซน Stop Loss) แล้วเกิดการ <strong>"ดึงราคากลับอย่างรุนแรง"</strong> โดยทิ้งไว้เพียงไส้เทียนยาวๆ (Rejection) เทรดเดอร์รายย่อยจะมองว่านี่คือการ Breakout หลอก แต่เราจะรู้ทันทีว่าการล่าสภาพคล่องเสร็จสิ้นแล้ว</p>
+
+        <h3>3. กับดักรายย่อย (Inducement - IDM)</h3>
+        <p>ตลาดไม่ได้วิ่งเป็นเส้นตรง อัลกอริทึมมักจะสร้าง <strong>"โครงสร้างหลอก"</strong> ขึ้นมาก่อนที่จะถึงโซนเข้าเทรดของสถาบันที่แท้จริง เพื่อหลอกล่อให้คนใจร้อนรีบเข้าตลาดก่อนเวลาอันควร</p>
+        <p>ลองจินตนาการว่ามี Order Block สวยๆ รออยู่ด้านล่าง ราคาย่อตัวลงมาแต่ยังไม่ทันแตะโซน กลับเด้งขึ้นไปสร้างแนวรับย่อยๆ รายย่อยที่กลัวตกรถจะรีบกดเข้าซื้อ (Early Entry) และวาง Stop Loss ไว้ใต้แนวรับใหม่นั้น แนวรับปลอมนี่แหละคือ <strong>Inducement (IDM)</strong> สุดท้ายตลาดจะทุบราคาลงมากวาด IDM นี้ทิ้ง แตะเข้าที่ Order Block ของจริง แล้วถึงพุ่งทะยานขึ้นไป</p>
+
+        <div class="chapter-divider"></div>
+
+        <!-- ภาคที่ 3 -->
+        <h2>ภาคที่ 3: โซนทำการของสถาบัน (Institutional POIs)</h2>
+        <p>เมื่อเรารู้ทิศทาง (Order Flow) และรู้ว่าสภาพคล่องโดนกวาดไปแล้ว คำถามต่อไปคือ "แล้วสถาบันดักรอเข้าออเดอร์อยู่ที่ราคาไหน?" เราเรียกโซนเหล่านี้ว่า <strong>Point of Interest (POI)</strong></p>
+
+        <h3>1. Fair Value Gaps (FVG)</h3>
+        <p>FVG หรือ Imbalance คือ "ความไม่สมดุลของราคา" ที่เกิดจากการที่ตลาดมีการเทขายหรือไล่ซื้ออย่างรุนแรงและรวดเร็ว จนทำให้รายย่อยไม่สามารถจับคู่คำสั่งซื้อขายได้ทัน เกิดเป็น "ช่องว่าง" บนกราฟ</p>
+        <ul>
+            <li><strong>วิธีมองหา FVG:</strong> ซูมเข้าไปดูแท่งเทียน 3 แท่งเรียงกัน FVG คือช่องว่างระหว่าง <strong>ไส้เทียนด้านบนของแท่งที่ 1</strong> และ <strong>ไส้เทียนด้านล่างของแท่งที่ 3</strong></li>
+            <li><strong>การใช้งาน:</strong> ธรรมชาติของอัลกอริทึมจะต้องพาราคากลับมาเติมเต็ม (Mitigate) ช่องว่างนี้เสมอเพื่อรักษาสมดุล FVG จึงทำหน้าที่เหมือน "แม่เหล็ก" ดึงดูดราคา และเป็นโซนดักรอเข้าเทรดชั้นยอด</li>
+        </ul>
+
+        <h3>2. Order Blocks (OB)</h3>
+        <p>Order Block ไม่ใช่แค่การมองหาแท่งเทียนสีตรงข้ามก่อนเกิดเทรนด์ แต่มันคือ <strong>"ร่องรอยการอัดฉีดเม็ดเงินก้อนสุดท้าย"</strong> ของสถาบันก่อนที่ตลาดจะเปลี่ยนทิศทาง</p>
+        <ul>
+            <li><strong>ลักษณะ OB ที่มีคุณภาพสูง:</strong>
+                <ol>
+                    <li>ต้องเป็นแท่งเทียนที่ส่งให้ราคาพุ่งแรงจนเกิด Break of Structure (BOS) หรือ CHOCH ได้สำเร็จ</li>
+                    <li>ต้องมี FVG ตามมาติดๆ เพื่อยืนยันว่ามีเม็ดเงินอัดฉีดเข้ามาจริง</li>
+                    <li><strong>สำคัญที่สุด:</strong> OB นั้นจะยิ่งทรงพลังหากก่อนหน้านั้นเพิ่งมีการกวาดสภาพคล่อง (Liquidity Sweep) เกิดขึ้น</li>
+                </ol>
+            </li>
+        </ul>
+        <p>สถาบันที่เปิดออเดอร์สวนทางเพื่อดันราคาในแท่ง OB จะอยู่ในสถานะ "ติดลบ" ในพอร์ตย่อย พวกเขาจึงต้องพาราคาย้อนกลับมาที่โคนแท่ง OB เพื่อปิดออเดอร์ที่ขาดทุนเหล่านั้น (Breakeven) นี่คือจังหวะที่เราจะตามน้ำเข้าไป</p>
+
+        <h3>3. Breaker Blocks (BB) & Mitigation Blocks (MB)</h3>
+        <p>ในโลกของการเทรด ไม่มีโซนไหนต้านทานได้ 100% บางครั้ง Order Block ก็ถูกทำลายทะลุไปได้ แต่ในระบบของสถาบัน ความล้มเหลวคือโอกาสใหม่เสมอ</p>
+        <ul>
+            <li><strong>Breaker Block (BB):</strong> คือ Order Block เก่าที่ถูกทำลายทะลุไป (Failed OB) เมื่อราคาวิ่งทะลุทำ High/Low ใหม่สำเร็จ OB เก่าที่ถูกทะลุนั้นจะเปลี่ยนสภาพจาก "แนวต้านกลายเป็นแนวรับ" คล้ายหลักการ Support/Resistance Flip </li>
+            <li><strong>Mitigation Block (MB):</strong> ทำงานเหมือน BB ทุกประการ แต่ต่างกันตรงที่ก่อนหน้าที่ราคาจะทะลุ OB ลงมา ราคานั้น "ไม่สามารถ" ขึ้นไปทำ High/Low ใหม่ได้สำเร็จ (Failure Swing) แสดงถึงแรงส่งที่อ่อนแอกว่า</li>
+        </ul>
+
+        <div class="chapter-divider"></div>
+
+        <!-- ภาคที่ 4 -->
+        <h2>ภาคที่ 4: การลั่นไกและการจัดการ (Execution & Advanced Price Action)</h2>
+        <p>เมื่อคุณวิเคราะห์โครงสร้างตลาดและได้โซนเข้าเทรดของสถาบัน (POI) เรียบร้อยแล้ว คำถามที่สำคัญที่สุดคือ <strong>"เราจะกดเข้าออเดอร์ตอนไหน?"</strong> มือใหม่มักตั้ง Pending Order (Limit) ทิ้งไว้ที่โซนทันที ซึ่งเสี่ยงสูงหากตลาดยังมี Momentum แรง แต่มืออาชีพจะรอการยืนยัน (Confirmation) เสมอ</p>
+
+        <h3>1. โซนยิงสไนเปอร์: Optimal Trade Entry (OTE)</h3>
+        <p>เครื่องมือที่ทรงพลังที่สุดในการหาจุดเข้าที่ได้เปรียบสถาบันคือ Fibonacci Retracement เราใช้เพื่อหา <strong>"โซนราคาถูก (Discount)"</strong> และ <strong>"โซนราคาแพง (Premium)"</strong></p>
+        <ul>
+            <li><strong>วิธีใช้งาน:</strong> ลาก Fibonacci จาก Swing Low ไปยัง Swing High โซนที่เราจะโฟกัสคือระดับความลึกที่ <strong>62%, 70.5% และ 79%</strong></li>
+            <li><strong>จุดเข้าที่สมบูรณ์แบบ (The Sweet Spot):</strong> ระดับ <strong>70.5%</strong> ถือเป็น OTE ที่มีนัยสำคัญที่สุด หากระดับราคานี้ไปซ้อนทับ (Confluence) กับ Order Block หรือ FVG พอดิบพอดี นั่นคือจุด "เหนี่ยวไก" ที่มีความแม่นยำสูงและเสี่ยงต่ำที่สุด</li>
+        </ul>
+
+        <h3>2. Price Action ในฐานะ "ตัวกรองขั้นสูง" (Entry Trigger)</h3>
+        <p>เราจะไม่เทรดแบบตาบอด (Blind Entry) แต่เราจะใช้พฤติกรรมราคา (Price Action) เป็นเกราะป้องกันชั้นสุดท้าย เมื่อราคาเดินทางมาถึงโซน POI หรือ OTE ของเรา ให้ทำตามนี้:</p>
+        <ol>
+            <li><strong>ซูมเข้าไทม์เฟรมเล็ก (LTF):</strong> หาก POI ของคุณอยู่ในกราฟ 4H ให้ดรอปลงไปดูกราฟ 15m หรือ 5m</li>
+            <li><strong>มองหาการปฏิเสธราคา (Rejection):</strong> รอให้เกิดแท่งเทียนทิ้งไส้ยาวๆ (Pin Bar) ปฏิเสธการทะลุโซน หรือเกิด Engulfing ที่แสดงถึงแรงซื้อ/ขายที่สวนกลับ</li>
+            <li><strong>รอ CHOCH ใน LTF:</strong> รอจนกว่ากราฟไทม์เฟรมเล็กจะทำ Change of Character ยืนยันว่าฝั่งตรงข้ามยอมแพ้แล้วจริงๆ จากนั้นค่อยเข้าเทรดที่ FVG เล็กๆ ที่เพิ่งเกิดใหม่</li>
+        </ol>
+
+        <h3>3. ประยุกต์ใช้กับกลยุทธ์ Scalping</h3>
+        <p>สำหรับสายทำกำไรระยะสั้น คุณสามารถนำแก่นของ ICT มาประยุกต์ใช้ในไทม์เฟรม 1m หรือ 5m ได้อย่างเฉียบคม โดยอาศัยจังหวะ "Liquidity Sweep" เป็นหลัก ทันทีที่ราคาพุ่งไปกวาด Inducement (IDM) แล้วทิ้งไส้กลับตัวอย่างรวดเร็ว คุณสามารถเข้าออเดอร์ Market ได้ทันที โดยตั้งเป้าหมายทำกำไรสั้นๆ ไว้ที่ Liquidity Pool ของฝั่งตรงข้าม</p>
+
+        <div class="chapter-divider"></div>
+
+        <!-- ภาคที่ 5 -->
+        <h2>ภาคที่ 5: การยกระดับสู่ความเป็นระบบ (Systematizing with Pine Script)</h2>
+        <p>ศัตรูตัวฉกาจที่สุดของเทรดเดอร์ไม่ใช่ตลาด แต่คือ "ตัวเราเอง" ความเหนื่อยล้าจากการเฝ้าหน้าจอ อารมณ์ ความกลัว และความโลภ มักทำให้เรามองข้ามกฎเกณฑ์ที่วางไว้ การนำเทคโนโลยีมาสร้างระบบคือหนทางสู่ความยั่งยืน</p>
+
+        <h3>1. ทำไมต้องใช้ Algorithmic Assistance?</h3>
+        <p>การวิเคราะห์ SMC/ICT ต้องใช้ความละเอียดสูง การตีกล่อง FVG หรือหา Order Block ด้วยตาเปล่าอาจทำให้พลาดจุดสำคัญ การสร้าง Custom Indicator บนแพลตฟอร์ม TradingView ด้วยภาษา Pine Script จะช่วยให้คอมพิวเตอร์คำนวณและวาดกล่องเฉพาะจุดที่ตรงตามเงื่อนไขเป๊ะๆ ช่วยให้คุณเทรดได้อย่างไร้อารมณ์</p>
+
+        <h3>2. แนวทางการสร้าง Indicator ของคุณเอง</h3>
+        <ul>
+            <li><strong>FVG & Imbalance Detector:</strong> เขียนลอจิกให้ระบบตรวจสอบช่องว่างระหว่าง High ของแท่งที่ 1 และ Low ของแท่งที่ 3 และให้วาดกล่องสี่เหลี่ยมอัตโนมัติ พร้อมฟังก์ชันลบกล่องทิ้งเมื่อราคาลงมา Mitigate ปิดช่องว่างนั้นแล้ว</li>
+            <li><strong>Order Flow Confluence:</strong> ผสานเงื่อนไขการกรองเทรนด์ เช่น เขียนโค้ดให้ระบบแสดงสัญญาณ Buy ก็ต่อเมื่อ ราคาปิดเหนือเส้น EMA ระยะยาว และเกิด CHOCH ขาขึ้นในไทม์เฟรมเล็กเท่านั้น</li>
+            <li><strong>Auto IDM Marking:</strong> ให้ระบบทำเครื่องหมาย $$ ไว้ที่สวิง High/Low ล่าสุดก่อนถึงโซน Order Block เพื่อเตือนสติว่านี่คือ Inducement อย่าเพิ่งเข้าเทรด</li>
+        </ul>
+
+        <h3>3. จิตวิทยาและการจัดการความเสี่ยง (The Ultimate Edge)</h3>
+        <p>ระบบเทรดที่ดีแค่ไหน หรือมี Indicator ที่เทพเพียงใด หากขาดการบริหารความเสี่ยง ทุกอย่างก็จบลงที่การล้างพอร์ต</p>
+        <ul>
+            <li><strong>Risk Management:</strong> มืออาชีพจะเสี่ยงไม่เกิน 1-2% ของเงินทุนต่อ 1 ไม้เทรดเสมอ การเข้าเทรดด้วยเทคนิค OTE ในไทม์เฟรมเล็ก จะช่วยให้ระยะ Stop Loss ของคุณแคบมากๆ ซึ่งส่งผลให้ Risk:Reward Ratio (RR) พุ่งสูงระดับ 1:3, 1:5 หรือ 1:10 ได้อย่างสบายๆ แปลว่าคุณแพ้ 3 ครั้ง ชนะแค่ 1 ครั้ง พอร์ตก็ยังคงเติบโต</li>
+        </ul>
+
+        <div class="pro-tip" style="border-left-color: var(--gold);">
+            <strong>The Process-Oriented Mindset (จิตวิทยาการลงทุน):</strong>
+            โฟกัสที่ "กระบวนการ" ไม่ใช่ "ผลกำไร" ถ้าราคาไม่มาถึงโซน OB, ถ้าไม่เกิด Liquidity Sweep, ถ้าระบบไม่แจ้งเตือน ให้ท่องไว้เสมอว่า <strong>"การไม่เทรด ก็คือการเทรดรูปแบบหนึ่งที่ช่วยปกป้องเงินทุนของคุณ"</strong> การทับมือให้เป็นคือทักษะที่แพงที่สุดของเทรดเดอร์มืออาชีพ
+        </div>
+
+        <div style="text-align: center; margin-top: 100px; padding-top: 50px; border-top: 2px solid var(--off-white-dark);">
+            <p style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--navy-blue); font-weight: 600;">End of The Institutional Edge</p>
+            <p style="font-size: 1rem; color: var(--gold); letter-spacing: 2px;">SUCCESS IS A JOURNEY, NOT A DESTINATION.</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
